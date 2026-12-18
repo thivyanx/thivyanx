@@ -4,8 +4,9 @@ I’m [**Thivyan**](), a Data Science undergraduate based in Sri Lanka.
 I’m passionate about solving problems with data and building practical tech solutions that actually work in the real world. I enjoy keeping things simple, writing clean code, and continuously improving my skills.
 
 **These days I’m focused on:**
-- Python & SQL 
-- Building responsive web projects
+- Python & SQL projects
+- Learning Linux 
+  
 
 ---
 
